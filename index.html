@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Boris Auto Repair — Glendale Auto Repair Shop</title>
+		<meta name="description" content="Boris Auto Repair — Family-owned honest auto repair in Glendale, CA. Honest service, fair prices, and quality repairs backed by decades of experience." />
+		<meta name="keywords" content="Auto Repair Glendale CA, Mechanic Glendale, Toyota Repair Glendale, Honest Mechanic Near Me" />
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	<body>
+		<!-- Loading screen -->
+		<div id="loader" class="loader">
+			<div class="loader-inner">
+				<div class="logo">Boris Auto Repair</div>
+				<div class="loader-sub">Trusted by Glendale Drivers.</div>
+				<div class="loader-bar"><span></span></div>
+			</div>
+		</div>
+
+		<div id="site" class="site--hidden">
+		<header class="site-header">
+			<nav class="nav container">
+				<a class="brand" href="#">Boris Auto Repair</a>
+				<button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+				<ul class="nav-links" role="menu">
+					<li><a href="#services">Services</a></li>
+					<li><a href="#reviews">Reviews</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#appointment">Book</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+				<a class="call-btn" href="tel:+18182444828">Call (818) 244-4828</a>
+			</nav>
+		</header>
+
+		<main>
+			<section class="hero hero--cinematic">
+				<video class="hero-video" autoplay muted loop playsinline poster="car4.avif">
+					<source src="assets/hero.mp4" type="video/mp4">
+					<!-- Replace assets/hero.mp4 with your optimized cinematic video -->
+				</video>
+				<div class="hero-overlay"></div>
+				<div class="hero-copy container">
+					<h1 class="headline">Where Glendale Brings Its Cars for Honest Care.</h1>
+					<p class="lead">Family-owned. Detail-driven. Trusted for generations.</p>
+					<div class="hero-ctas">
+						<a class="btn primary" href="#book">Schedule Service</a>
+						<a class="btn outline" href="tel:+18182444828">Call Boris</a>
+					</div>
+				</div>
+			</section>
+
+			<section class="trust container" aria-labelledby="trust-heading">
+				<h2 id="trust-heading">Why Customers Trust Boris</h2>
+				<div class="trust-floating">
+					<div class="glass-card" data-n="1">
+						<h3>Honest Advice</h3>
+						<p>Clear recommendations based on what your car actually needs.</p>
+						<div class="counter" data-target="1">0</div>
+					</div>
+					<div class="glass-card" data-n="2">
+						<h3>Fair Pricing</h3>
+						<p>Upfront estimates, no surprises.</p>
+						<div class="counter" data-target="20">0</div>
+					</div>
+					<div class="glass-card" data-n="3">
+						<h3>Expert Diagnostics</h3>
+						<p>Advanced tools and experienced technicians.</p>
+						<div class="counter" data-target="4.8">0</div>
+					</div>
+					<div class="glass-card" data-n="4">
+						<h3>Family-Owned Care</h3>
+						<p>Personal service for every customer.</p>
+						<div class="counter" data-target="141">0</div>
+					</div>
+					<div class="glass-card" data-n="5">
+						<h3>Quality Workmanship</h3>
+						<p>Pride in repairs done right the first time.</p>
+						<div class="counter" data-target="1000">0</div>
+					</div>
+				</div>
+				<div class="stats large-stats">
+					<div class="stat big" data-target="141">141+<span>Google Reviews</span></div>
+					<div class="stat big" data-target="4.8">4.8★<span>Average Rating</span></div>
+					<div class="stat big" data-target="20">20+<span>Years Experience</span></div>
+					<div class="stat big" data-target="1000">1000+<span>Cars Serviced</span></div>
+				</div>
+			</section>
+
+			<section id="services" class="services container" aria-labelledby="services-heading">
+				<h2 id="services-heading">Services</h2>
+				<div class="services-grid">
+					<div class="service-card"> <div class="icon">🔧</div><h4>Oil Changes</h4></div>
+					<div class="service-card"> <div class="icon">🛑</div><h4>Brake Repair</h4></div>
+					<div class="service-card"> <div class="icon">⚙️</div><h4>Engine Diagnostics</h4></div>
+					<div class="service-card"> <div class="icon">🔁</div><h4>Transmission Service</h4></div>
+					<div class="service-card"> <div class="icon">🔋</div><h4>Alternator Replacement</h4></div>
+					<div class="service-card"> <div class="icon">🏭</div><h4>Factory Maintenance</h4></div>
+					<div class="service-card"> <div class="icon">🔌</div><h4>Battery Replacement</h4></div>
+					<div class="service-card"> <div class="icon">🛞</div><h4>Suspension Repair</h4></div>
+					<div class="service-card"> <div class="icon">🌡️</div><h4>Cooling System Service</h4></div>
+					<div class="service-card"> <div class="icon">💡</div><h4>Check Engine Light Diagnostics</h4></div>
+				</div>
+			</section>
+
+			<section id="reviews" class="reviews container" aria-labelledby="reviews-heading">
+				<h2 id="reviews-heading">What Our Customers Say</h2>
+				<div class="testimonials-wall" aria-hidden="false">
+					<div class="tw-column">
+						<div class="review-card"><div class="meta"><div class="avatar">B</div><div><strong>A rare mechanic</strong><div class="stars">★★★★★</div></div></div><p>"A rare mechanic who truly cares."</p></div>
+						<div class="review-card"><div class="meta"><div class="avatar">M</div><div><strong>He goes the extra mile</strong><div class="stars">★★★★★</div></div></div><p>"He goes the extra mile."</p></div>
+					</div>
+					<div class="tw-column">
+						<div class="review-card"><div class="meta"><div class="avatar">S</div><div><strong>Transparent and trustworthy</strong><div class="stars">★★★★★</div></div></div><p>"Transparent and trustworthy."</p></div>
+						<div class="review-card"><div class="meta"><div class="avatar">F</div><div><strong>Family mechanic</strong><div class="stars">★★★★★</div></div></div><p>"Our family mechanic for years."</p></div>
+					</div>
+				</div>
+				<p class="center"><a class="btn outline" href="https://www.google.com/maps/place/2060+E+Chevy+Chase+Dr,+Glendale,+CA+91206/reviews" target="_blank" rel="noopener">Read More Reviews</a></p>
+			</section>
+
+			<section id="about" class="about container" aria-labelledby="about-heading">
+				<h2 id="about-heading">About Boris</h2>
+				<div class="about-grid">
+					<div>
+						<p>Boris Auto Repair is a family-owned shop in Glendale. Customers return for years because we value honesty, clear explanations, and pride in our workmanship.</p>
+						<p>We explain repairs before performing them and build lasting relationships founded on trust.</p>
+					</div>
+					<img src="car1.jpg" alt="Shop photo" />
+				</div>
+			</section>
+
+			<section class="community container" aria-labelledby="community-heading">
+				<h2 id="community-heading">Part of the Glendale Community</h2>
+				<p>Customer vehicles, shop moments, and before-and-after stories.</p>
+				<div class="masonry" id="masonry-gallery">
+					<img src="car2.jpg" alt="Customer vehicle" />
+					<img src="car5.jpg" alt="Shop interior" />
+					<img src="car6.jpg" alt="Customer" />
+					<img src="car1.jpg" alt="Shop" />
+					<img src="car4.avif" alt="Mechanic" />
+				</div>
+			</section>
+
+			<section id="appointment" class="appointment container" aria-labelledby="appointment-heading">
+				<h2 id="appointment-heading">Book a Premium Appointment</h2>
+				<div class="booking">
+					<div class="progress"><div class="progress-bar" style="width:0%"></div></div>
+					<form id="booking-form" class="booking-form">
+						<div class="step" data-step="1">
+							<label><span>Vehicle Make</span>
+								<select name="make">
+									<option>Toyota</option>
+									<option>Honda</option>
+									<option>Ford</option>
+									<option>Other</option>
+								</select>
+							</label>
+							<label><span>Model</span><input name="model"></label>
+							<div class="actions"><button type="button" class="btn primary next-step">Next</button></div>
+						</div>
+						<div class="step" data-step="2" style="display:none">
+							<label><span>Name</span><input name="name" required></label>
+							<label><span>Phone</span><input name="phone" type="tel" required></label>
+							<div class="actions"><button type="button" class="btn outline prev-step">Back</button><button type="button" class="btn primary next-step">Next</button></div>
+						</div>
+						<div class="step" data-step="3" style="display:none">
+							<label><span>Preferred Date</span><input name="date" type="date"></label>
+							<label class="full"><span>Service Needed</span><textarea name="service"></textarea></label>
+							<div class="actions"><button type="button" class="btn outline prev-step">Back</button><button type="submit" class="btn primary">Confirm</button></div>
+						</div>
+					</form>
+					<div id="booking-success" class="booking-success" style="display:none">Thank you for trusting Boris Auto Repair. We'll contact you shortly.</div>
+				</div>
+			</section>
+
+			<section id="faq" class="faq container" aria-labelledby="faq-heading">
+				<h2 id="faq-heading">Frequently Asked Questions</h2>
+				<div class="accordion">
+					<button class="acc-toggle" aria-expanded="false">Do I need an appointment?</button>
+					<div class="acc-panel">Appointments help us serve you faster, but walk-ins are welcome when capacity allows.</div>
+					<button class="acc-toggle" aria-expanded="false">What vehicles do you service?</button>
+					<div class="acc-panel">We service most domestic and import cars and light trucks. Contact us for special cases.</div>
+					<button class="acc-toggle" aria-expanded="false">How often should I change my oil?</button>
+					<div class="acc-panel">Follow your owner's manual. Many modern vehicles use 5,000–10,000 mile intervals depending on oil type.</div>
+					<button class="acc-toggle" aria-expanded="false">Do you provide diagnostics?</button>
+					<div class="acc-panel">Yes — we provide professional engine diagnostics and clear explanations before any work.</div>
+					<button class="acc-toggle" aria-expanded="false">Do you honor extended warranties?</button>
+					<div class="acc-panel">We can often work with extended warranties. Bring your paperwork and we'll review coverage.</div>
+				</div>
+			</section>
+
+			<section id="contact" class="contact container" aria-labelledby="contact-heading">
+				<h2 id="contact-heading">Contact & Location</h2>
+				<div class="contact-grid">
+					<div>
+						<p><strong>Boris Auto Repair</strong><br>2060 E Chevy Chase Dr, Glendale, CA 91206</p>
+						<p><a href="tel:+18182444828">(818) 244-4828</a></p>
+						<p><strong>Hours</strong><br>Mon-Fri 8:00am–5:30pm<br>Sat 8:00am–1:00pm<br>Sun Closed</p>
+						<p><a class="btn outline" href="https://www.google.com/maps/dir/?api=1&destination=2060+E+Chevy+Chase+Dr+Glendale+CA+91206" target="_blank" rel="noopener">Get Directions</a></p>
+					</div>
+					<div class="mapwrap">
+						<iframe title="Boris Auto Repair map" src="https://www.google.com/maps?q=2060+E+Chevy+Chase+Dr,+Glendale,+CA+91206&output=embed" loading="lazy"></iframe>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-grid">
+				<div>
+					<strong>Boris Auto Repair</strong>
+					<p>(818) 244-4828<br>2060 E Chevy Chase Dr, Glendale, CA 91206</p>
+				</div>
+				<div>
+					<h4>Quick Links</h4>
+					<ul>
+						<li><a href="#services">Services</a></li>
+						<li><a href="#reviews">Reviews</a></li>
+						<li><a href="#appointment">Book</a></li>
+						<li><a href="#contact">Contact</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="copyright">© <span id="year"></span> Boris Auto Repair. All rights reserved.</div>
+		</footer>
+
+		<script src="scripts.js" defer></script>
+	</body>
+</html>
